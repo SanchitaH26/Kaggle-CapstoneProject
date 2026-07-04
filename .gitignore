@@ -1,0 +1,19 @@
+# Secrets - never commit these
+.streamlit/secrets.toml
+*.env
+.env
+
+# Local encrypted database
+data/
+*.db
+
+# Python junk
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
